@@ -1,0 +1,5 @@
+{
+  "name": "Wedding Invitation Envelope",
+  "description": "An animated digital wedding envelope that opens to reveal an invitation card and tracks views in a Google Sheet.",
+  "requestFramePermissions": []
+}
